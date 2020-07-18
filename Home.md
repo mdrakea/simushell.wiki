@@ -1,5 +1,1 @@
-Welcome to the simushell wiki!
-
-Current pages:
-
-Commands: current list of commands (probably not up to date)
+Wiki Deprecated; See website at https://ruthenic.github.io/simushell/
